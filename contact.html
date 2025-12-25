@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Numerix Solutions</title>
+  <meta name="description" content="Contact Numerix Solutions in Multan for business analytics, reporting, and academic support." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container">
+      <div class="navInner">
+        <a class="brand" href="index.html"><span class="logoDot"></span><span>NUMERIX SOLUTIONS</span></a>
+
+        <nav class="links">
+          <a href="index.html" data-page="index.html">Home</a>
+          <a href="about.html" data-page="about.html">About Us</a>
+          <a href="services.html" data-page="services.html">Services</a>
+          <a href="contact.html" data-page="contact.html">Contact Us</a>
+        </nav>
+
+        <div class="actions">
+          <button id="themeBtn" class="btn ghost desktopOnly" type="button">Toggle Theme</button>
+          <a class="btn primary desktopOnly" href="contact.html">Book a Free Call</a>
+          <button id="burger" class="btn hamburger" type="button">☰</button>
+        </div>
+      </div>
+
+      <div id="mobilePanel" class="mobile">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h1 class="h2" style="font-size: clamp(26px, 3vw, 40px); margin-top:12px;">Contact Us</h1>
+      <p class="sub">
+        Use the form below to send a message.
+      </p>
+
+      <div class="split">
+        <div class="card pad">
+          <h3 class="cardTitle">Send a Message</h3>
+          <form id="contactForm" class="form">
+            <input id="name" class="input" type="text" placeholder="Your name" />
+            <input id="email" class="input" type="email" placeholder="Your email" />
+            <textarea id="message" class="input" rows="6" placeholder="Tell us what you need (service + short details)"></textarea>
+            <button class="btn primary" type="submit">Send Message</button>
+          </form>
+        </div>
+
+        <div class="card pad">
+          <h3 class="cardTitle">Business Contact</h3>
+          <p class="cardText"><b>City:</b> Multan</p>
+          <p class="cardText"><b>Email:</b>rafiatehreem617@gmail.com</p>
+          <p class="cardText"><b>Service Type:</b> Business + Academic Support</p>
+
+          <div style="height:12px"></div>
+
+          <h3 class="cardTitle">What to include in your message</h3>
+          <ul class="list">
+            <li>Which service you need</li>
+            <li>Goal (business decision, report, assignment, etc.)</li>
+            <li>Data format (Excel / CSV / text summary)</li>
+            <li>Deadline (if any)</li>
+          </ul>
+
+          <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap">
+            <a class="btn" href="services.html">Browse Services</a>
+            <a class="btn primary" href="index.html">Back to Home</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footerRow">
+        <div class="brand"><span class="logoDot"></span><span>NUMERIX SOLUTIONS</span></div>
+        <div style="display:flex; gap:18px; flex-wrap:wrap">
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+        </div>
+      </div>
+      <div style="margin-top:16px; font-size:13px">© <span id="year"></span> Numerix Solutions</div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

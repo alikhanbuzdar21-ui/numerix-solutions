@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Numerix Solutions — Math-Driven Business Support</title>
+  <meta name="description" content="Numerix Solutions provides mathematics, statistics, business analysis, reporting, analytics, and documentation support." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container">
+      <div class="navInner">
+        <a class="brand" href="index.html">
+          <span class="logoDot"></span>
+          <span>NUMERIX SOLUTIONS</span>
+        </a>
+
+        <nav class="links">
+          <a href="index.html" data-page="index.html">Home</a>
+          <a href="about.html" data-page="about.html">About Us</a>
+          <a href="services.html" data-page="services.html">Services</a>
+          <a href="contact.html" data-page="contact.html">Contact Us</a>
+        </nav>
+
+        <div class="actions">
+          <button id="themeBtn" class="btn ghost desktopOnly" type="button">Toggle Theme</button>
+          <a class="btn primary desktopOnly" href="contact.html">Book a Free Call</a>
+          <button id="burger" class="btn hamburger" type="button" aria-label="Open menu">☰</button>
+        </div>
+      </div>
+
+      <div id="mobilePanel" class="mobile">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn primary" href="contact.html" style="margin-top:10px; width:100%">Book a Free Call</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+
+      <div class="heroGrid">
+        <div>
+          <h1 class="h1">Transforming Mathematics Into Smart Business Solutions.</h1>
+          <p class="sub">
+            Numerix Solutions helps students and small businesses turn data into clarity—through statistics,
+            financial analysis, reporting, analytics, and structured documentation.
+          </p>
+
+          <div style="display:flex; gap:10px; flex-wrap:wrap">
+            <a class="btn primary" href="services.html">Explore Services</a>
+            <a class="btn" href="about.html">Why Numerix?</a>
+            <a class="btn" href="contact.html">Contact</a>
+          </div>
+
+          <div class="heroMeta">
+            <span class="pill">Excel Reporting</span>
+            <span class="pill">Business Analytics</span>
+            <span class="pill">Statistics Support</span>
+            <span class="pill">Documentation</span>
+            <span class="pill">Crypto Awareness</span>
+          </div>
+        </div>
+
+        <!-- Illustration-style hero banner (girl + math overlay) -->
+        <div class="heroArt">
+          <div class="glow"></div>
+          <div class="glow2"></div>
+
+          <!-- SVG illustration -->
+          <svg viewBox="0 0 900 520" width="100%" height="100%" aria-label="Illustration of a girl with advanced mathematics" role="img">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0" stop-color="#7c3aed" stop-opacity="0.85"/>
+                <stop offset="1" stop-color="#22c55e" stop-opacity="0.65"/>
+              </linearGradient>
+              <linearGradient id="g2" x1="0" x2="1">
+                <stop offset="0" stop-color="#22d3ee" stop-opacity="0.85"/>
+                <stop offset="1" stop-color="#7c3aed" stop-opacity="0.75"/>
+              </linearGradient>
+              <filter id="softGlow">
+                <feGaussianBlur stdDeviation="6" result="b"/>
+                <feMerge>
+                  <feMergeNode in="b"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+            </defs>
+
+            <!-- floating math bubbles -->
+            <g opacity="0.9" filter="url(#softGlow)">
+              <circle cx="680" cy="95" r="40" fill="url(#g2)" opacity="0.35"/>
+              <circle cx="745" cy="165" r="22" fill="url(#g1)" opacity="0.35"/>
+              <circle cx="770" cy="80" r="16" fill="url(#g1)" opacity="0.25"/>
+              <circle cx="120" cy="90" r="34" fill="url(#g2)" opacity="0.22"/>
+              <circle cx="170" cy="170" r="18" fill="url(#g1)" opacity="0.20"/>
+            </g>
+
+            <!-- desk + screen -->
+            <rect x="110" y="360" width="690" height="26" rx="13" fill="rgba(255,255,255,0.10)"/>
+            <rect x="230" y="230" width="250" height="155" rx="18" fill="rgba(255,255,255,0.10)" stroke="rgba(255,255,255,0.18)"/>
+            <rect x="250" y="250" width="210" height="20" rx="10" fill="rgba(34,211,238,0.22)"/>
+            <rect x="250" y="285" width="160" height="16" rx="8" fill="rgba(124,58,237,0.22)"/>
+            <rect x="250" y="315" width="190" height="16" rx="8" fill="rgba(34,197,94,0.22)"/>
+
+            <!-- Girl (stylized illustration) -->
+            <!-- hair -->
+            <path d="M585 205c55 0 90 45 90 95 0 45-22 78-42 98-12 12-30 28-56 28-30 0-48-16-60-30-18-22-34-50-34-92 0-54 40-99 102-99z"
+                  fill="rgba(255,255,255,0.10)" stroke="rgba(255,255,255,0.20)"/>
+            <!-- face -->
+            <ellipse cx="588" cy="275" rx="38" ry="46" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.18)"/>
+            <!-- neck -->
+            <rect x="572" y="312" width="32" height="22" rx="10" fill="rgba(255,255,255,0.12)"/>
+            <!-- blazer -->
+            <path d="M520 430c20-64 42-92 70-104 20-9 50-9 72 0 28 12 50 40 70 104"
+                  fill="rgba(255,255,255,0.10)" stroke="rgba(255,255,255,0.18)"/>
+            <path d="M575 334c18 28 34 48 54 64" stroke="url(#g1)" stroke-width="6" opacity="0.7"/>
+
+            <!-- equations text (stylized) -->
+            <g fill="rgba(255,255,255,0.55)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono'" font-size="18" opacity="0.75">
+              <text x="110" y="115">∫ e^x dx = e^x + C</text>
+              <text x="110" y="145">P(A|B) = P(A∩B) / P(B)</text>
+              <text x="110" y="175">σ² = Σ(x-μ)² / n</text>
+              <text x="520" y="120">y = mx + c</text>
+              <text x="520" y="150">lim x→0 (sin x)/x = 1</text>
+              <text x="520" y="180">∇f(x) = 0</text>
+              <text x="320" y="455">DATA → INSIGHT → DECISION</text>
+            </g>
+          </svg>
+
+          <!-- extra overlay lines (math grid look) -->
+          <svg class="mathOverlay" viewBox="0 0 900 520" preserveAspectRatio="none">
+            <g stroke="rgba(255,255,255,0.12)" stroke-width="1">
+              <path d="M0 80 H900" />
+              <path d="M0 140 H900" />
+              <path d="M0 200 H900" />
+              <path d="M0 260 H900" />
+              <path d="M0 320 H900" />
+              <path d="M0 380 H900" />
+              <path d="M140 0 V520" />
+              <path d="M260 0 V520" />
+              <path d="M380 0 V520" />
+              <path d="M500 0 V520" />
+              <path d="M620 0 V520" />
+              <path d="M740 0 V520" />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section compact">
+    <div class="container">
+      <h2 class="h2">Why Numerix Solutions?</h2>
+      <p class="sub">
+        We focus on clean thinking, clear reporting, and practical decision support—so your numbers become understandable and usable.
+      </p>
+
+      <div class="grid cols3">
+        <div class="card pad">
+          <div class="kpiRow">
+            <div>
+              <strong>Accuracy First</strong>
+              <p class="cardText">We prioritize correctness, validation, and neat structure in every deliverable.</p>
+            </div>
+            <span>✅</span>
+          </div>
+        </div>
+
+        <div class="card pad">
+          <div class="kpiRow">
+            <div>
+              <strong>Business-Friendly</strong>
+              <p class="cardText">We translate technical math & stats into simple, action-focused insights.</p>
+            </div>
+            <span>📈</span>
+          </div>
+        </div>
+
+        <div class="card pad">
+          <div class="kpiRow">
+            <div>
+              <strong>Documentation Ready</strong>
+              <p class="cardText">Reports are clean, formatted, and ready for submission or presentation.</p>
+            </div>
+            <span>📝</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES PREVIEW -->
+  <section class="section">
+    <div class="container">
+      <h2 class="h2">Our Services</h2>
+
+      <div class="grid cols3">
+        <a class="card serviceCard" href="service-math.html">
+          <h3 class="cardTitle">Mathematics & Statistics Support</h3>
+          <p class="cardText">Probability, hypothesis testing, distributions, interpretation, and research support.</p>
+        </a>
+
+        <a class="card serviceCard" href="service-finance.html">
+          <h3 class="cardTitle">Financial & Business Analysis</h3>
+          <p class="cardText">KPIs, trend analysis, profitability review, and decision-ready summaries.</p>
+        </a>
+
+        <a class="card serviceCard" href="service-data.html">
+          <h3 class="cardTitle">Data Handling & Reporting</h3>
+          <p class="cardText">Excel reporting, data cleaning, dashboards, charts, and validation.</p>
+        </a>
+
+        <a class="card serviceCard" href="service-ml.html">
+          <h3 class="cardTitle">Business Analytics & Machine Learning</h3>
+          <p class="cardText">Basic ML awareness, forecasting mindset, segmentation, and evaluation concepts.</p>
+        </a>
+
+        <a class="card serviceCard" href="service-crypto.html">
+          <h3 class="cardTitle">Digital Finance & Cryptography Awareness</h3>
+          <p class="cardText">Crypto fundamentals, security basics, risk awareness, and safe practices.</p>
+        </a>
+
+        <a class="card serviceCard" href="service-academic.html">
+          <h3 class="cardTitle">Academic & Documentation Support</h3>
+          <p class="cardText">Assignments, formatting, structured explanations, and clean writeups.</p>
+        </a>
+      </div>
+
+      <div style="margin-top:16px; display:flex; gap:10px; flex-wrap:wrap">
+        <a class="btn primary" href="services.html">View All Services</a>
+        <a class="btn" href="contact.html">Request a Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section compact">
+    <div class="container">
+      <h2 class="h2">Key Skills</h2>
+      <p class="sub">
+        Strong analytical skills are the foundation of reliable business support. Here are the core strengths behind Numerix Solutions.
+      </p>
+
+      <div class="grid cols3">
+        <div class="card pad"><h3 class="cardTitle">Numerical & Analytical Thinking</h3><p class="cardText">Logical reasoning to interpret problems and design the right solution approach.</p></div>
+        <div class="card pad"><h3 class="cardTitle">Data Handling & Reporting (Excel)</h3><p class="cardText">Clean spreadsheets, dashboards, charts, and structured reporting for clarity.</p></div>
+        <div class="card pad"><h3 class="cardTitle">Business Analytics & ML (Foundations)</h3><p class="cardText">Trend thinking, forecasting concepts, and practical analytics awareness.</p></div>
+        <div class="card pad"><h3 class="cardTitle">Digital Finance & Cryptography Knowledge</h3><p class="cardText">Awareness of crypto basics, security, and risk reduction for users.</p></div>
+        <div class="card pad"><h3 class="cardTitle">Accuracy & Attention to Detail</h3><p class="cardText">Validation, error checking, and clean presentation across deliverables.</p></div>
+        <div class="card pad"><h3 class="cardTitle">Problem Solving & Responsibility</h3><p class="cardText">Clear communication, organized workflow, and reliable delivery.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container">
+      <h2 class="h2">FAQ</h2>
+      <p class="sub">Quick answers about the workflow and what you receive.</p>
+
+
+        <div class="card faqItem">
+          <div class="faqQ"><h4>Do you provide deliverables like Excel files and reports?</h4><span>+</span></div>
+          <div class="faqA">Yes. Typical deliverables include Excel reports, summaries, charts, cleaned data, and written explanations (depending on the service).</div>
+        </div>
+
+<br>
+        <div class="card faqItem">
+          <div class="faqQ"><h4>Can students use this for mathematics and statistics help?</h4><span>+</span></div>
+          <div class="faqA">Yes. The Mathematics & Statistics Support and Academic Support services are ideal for assignments, research understanding, and report writing.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section compact">
+    <div class="container">
+      <div class="card pad">
+        <div class="split" style="align-items:center">
+          <div>
+            <h2 class="h2" style="margin:0">Need clear reports or better decisions from data?</h2>
+            <p class="sub" style="margin:10px 0 0">Send a message and we’ll suggest the best service path.</p>
+          </div>
+          <div style="display:flex; gap:10px; justify-content:flex-end; flex-wrap:wrap">
+            <a class="btn primary" href="contact.html">Contact Us</a>
+            <a class="btn" href="services.html">Browse Services</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footerRow">
+        <div>
+          <div class="brand"><span class="logoDot"></span><span>NUMERIX SOLUTIONS</span></div>
+          <div style="margin-top:10px">Math-driven business and academic support • Multan, Pakistan</div>
+        </div>
+        <div style="display:flex; gap:18px; flex-wrap:wrap">
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div style="margin-top:16px; font-size:13px">© <span id="year"></span> Numerix Solutions</div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

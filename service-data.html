@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Handling & Reporting — Numerix Solutions</title>
+  <meta name="description" content="Data handling and reporting with Excel: cleaning, validation, dashboards, charts, and summaries." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container">
+      <div class="navInner">
+        <a class="brand" href="index.html"><span class="logoDot"></span><span>NUMERIX SOLUTIONS</span></a>
+        <nav class="links">
+          <a href="index.html" data-page="index.html">Home</a>
+          <a href="about.html" data-page="about.html">About Us</a>
+          <a href="services.html" data-page="services.html">Services</a>
+          <a href="contact.html" data-page="contact.html">Contact Us</a>
+        </nav>
+        <div class="actions">
+          <button id="themeBtn" class="btn ghost desktopOnly" type="button">Toggle Theme</button>
+          <a class="btn primary desktopOnly" href="contact.html">Book a Free Call</a>
+          <button id="burger" class="btn hamburger" type="button">☰</button>
+        </div>
+      </div>
+      <div id="mobilePanel" class="mobile">
+        <a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <span class="badge">📊 Service Page</span>
+      <h1 class="h2" style="font-size: clamp(26px, 3vw, 40px); margin-top:12px;">Data Handling & Reporting</h1>
+      <p class="sub">
+        This service is focused on clean data preparation and professional reporting.
+        It is ideal when you have messy data, missing values, inconsistent formats, or confusing spreadsheets.
+      </p>
+
+      <div class="split">
+        <div class="card pad">
+          <h3 class="cardTitle">What we do</h3>
+          <ul class="list">
+            <li>Data cleaning (duplicates, missing values, formatting issues)</li>
+            <li>Validation and accuracy checks</li>
+            <li>Excel dashboard style summaries and charts</li>
+            <li>Readable tables, headings, and structured layout</li>
+          </ul>
+        </div>
+
+        <div class="card pad">
+          <h3 class="cardTitle">Deliverables</h3>
+          <ul class="list">
+            <li>Clean Excel file (well-structured)</li>
+            <li>Charts + summary tables</li>
+            <li>Short explanation notes (how to read the report)</li>
+            <li>Optional: simple KPI overview page</li>
+          </ul>
+
+          <div class="note" style="margin-top:12px;">
+            Best for: Businesses and students needing neat submission-ready reports.
+          </div>
+
+          <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap">
+            <a class="btn primary" href="contact.html">Request This Service</a>
+            <a class="btn" href="services.html">Back to Services</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footerRow">
+        <div class="brand"><span class="logoDot"></span><span>NUMERIX SOLUTIONS</span></div>
+        <div style="display:flex; gap:18px; flex-wrap:wrap"><a href="services.html">Services</a><a href="contact.html">Contact</a></div>
+      </div>
+      <div style="margin-top:16px; font-size:13px">© <span id="year"></span> Numerix Solutions</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

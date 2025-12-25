@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Numerix Solutions</title>
+  <meta name="description" content="Services offered by Numerix Solutions: statistics support, business analysis, reporting, analytics, crypto awareness, and academic documentation." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container">
+      <div class="navInner">
+        <a class="brand" href="index.html"><span class="logoDot"></span><span>NUMERIX SOLUTIONS</span></a>
+
+        <nav class="links">
+          <a href="index.html" data-page="index.html">Home</a>
+          <a href="about.html" data-page="about.html">About Us</a>
+          <a href="services.html" data-page="services.html">Services</a>
+          <a href="contact.html" data-page="contact.html">Contact Us</a>
+        </nav>
+
+        <div class="actions">
+          <button id="themeBtn" class="btn ghost desktopOnly" type="button">Toggle Theme</button>
+          <a class="btn primary desktopOnly" href="contact.html">Book a Free Call</a>
+          <button id="burger" class="btn hamburger" type="button">☰</button>
+        </div>
+      </div>
+
+      <div id="mobilePanel" class="mobile">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h1 class="h2" style="font-size: clamp(26px, 3vw, 40px); margin-top:12px;">Services</h1>
+      <p class="sub">
+        Below are the main services offered by Numerix Solutions.
+      </p>
+
+      <div class="grid cols3">
+        <a class="card serviceCard" href="service-math.html">
+          <h3 class="cardTitle">Mathematics & Statistics Support</h3>
+          <p class="cardText">Probability, distributions, hypothesis testing, interpretation, and guidance.</p>
+        </a>
+
+        <a class="card serviceCard" href="service-finance.html">
+          <h3 class="cardTitle">Financial & Business Analysis</h3>
+          <p class="cardText">KPIs, profitability analysis, trends, and decision-ready business summaries.</p>
+        </a>
+
+        <a class="card serviceCard" href="service-data.html">
+          <h3 class="cardTitle">Data Handling & Reporting</h3>
+          <p class="cardText">Excel-based reporting, cleaning, dashboards, charting, and validation.</p>
+        </a>
+
+        <a class="card serviceCard" href="service-ml.html">
+          <h3 class="cardTitle">Business Analytics & Machine Learning</h3>
+          <p class="cardText">Analytics thinking, forecasting basics, segmentation, and evaluation awareness.</p>
+        </a>
+
+        <a class="card serviceCard" href="service-crypto.html">
+          <h3 class="cardTitle">Digital Finance & Cryptography Awareness</h3>
+          <p class="cardText">Crypto fundamentals, security basics, and safe practice awareness.</p>
+        </a>
+
+        <a class="card serviceCard" href="service-academic.html">
+          <h3 class="cardTitle">Academic & Documentation Support</h3>
+          <p class="cardText">Assignments, formatting, clarity, structured reports, and documentation.</p>
+        </a>
+      </div>
+
+      <div style="margin-top:16px" class="card pad">
+        <h3 class="cardTitle">Recommended Packages</h3>
+        <div class="grid cols3">
+          <div class="card pad">
+            <h4 style="margin:0 0 6px">Starter Report</h4>
+            <p class="cardText">Clean Excel report + KPI summary + charts (basic dashboard style).</p>
+          </div>
+          <div class="card pad">
+            <h4 style="margin:0 0 6px">Business Insights</h4>
+            <p class="cardText">Trend analysis + recommendations + clear written interpretation.</p>
+          </div>
+          <div class="card pad">
+            <h4 style="margin:0 0 6px">Academic Support</h4>
+            <p class="cardText">Structured writeup + formatting + step-by-step explanation support.</p>
+          </div>
+        </div>
+
+        <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+          <a class="btn primary" href="contact.html">Request a Package</a>
+          <a class="btn" href="index.html">Back to Home</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footerRow">
+        <div class="brand"><span class="logoDot"></span><span>NUMERIX SOLUTIONS</span></div>
+        <div style="display:flex; gap:18px; flex-wrap:wrap">
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div style="margin-top:16px; font-size:13px">© <span id="year"></span> Numerix Solutions</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
